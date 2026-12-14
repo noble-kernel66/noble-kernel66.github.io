@@ -1,0 +1,796 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我和老女人_中年女性情感故事_成熟女人的生活智慧</title>
+<meta name="description" content="我和老女人，记录中年女性与年轻人的真实情感故事，分享成熟女人的生活智慧、相处之道与人生感悟，让每一段跨越年龄的情谊都被看见。">
+<meta name="keywords" content="我和老女人,中年女性,情感故事,成熟女人,生活智慧">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "我和老女人",
+  "alternateName": "我和老女人·情感故事站",
+  "url": "https://example.com/",
+  "description": "记录我和老女人之间的情感故事，分享成熟女人的生活智慧与相处之道。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --primary:#1f3a5f;
+  --primary-light:#2e5688;
+  --accent:#c9776b;
+  --accent-soft:#f3e3df;
+  --ink:#22303f;
+  --muted:#5b6b7c;
+  --line:#e2e8ef;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(31,58,95,.08);
+  --shadow-hover:0 14px 34px rgba(31,58,95,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-light);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:clamp(1.15rem,2.2vw,1.4rem);
+  font-weight:800;color:var(--primary);letter-spacing:.06em;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:10px;height:26px;border-radius:4px;
+  background:linear-gradient(180deg,var(--primary),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;color:var(--primary);
+  cursor:pointer;
+}
+.nav-links{display:flex;gap:.25rem;list-style:none;flex-wrap:wrap}
+.nav-links a{
+  display:block;padding:.45rem .7rem;border-radius:8px;
+  color:var(--muted);font-size:.94rem;font-weight:500;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--primary)}
+.nav-links a.active{color:var(--primary);font-weight:700}
+
+/* 搜索条 */
+.searchbar{
+  display:flex;align-items:center;gap:.6rem;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .35rem .35rem 1rem;
+  box-shadow:var(--shadow);
+  max-width:520px;
+}
+.searchbar input{
+  flex:1;border:none;background:transparent;font-size:.95rem;
+  padding:.5rem 0;color:var(--ink);min-width:0;
+}
+.searchbar input:focus{outline:none}
+.searchbar button{
+  border:none;background:var(--primary);color:#fff;
+  border-radius:999px;padding:.55rem 1.1rem;font-size:.9rem;
+  cursor:pointer;transition:background .2s,transform .15s;
+}
+.searchbar button:hover{background:var(--accent);transform:translateY(-1px)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1000px 380px at 82% -12%,rgba(201,119,107,.18),transparent 62%),
+    radial-gradient(760px 320px at 6% 0%,rgba(46,86,136,.16),transparent 60%),
+    linear-gradient(160deg,#f9fbfd,#eef3f9);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.2rem,6vw,4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.8rem,4.4vw,2.9rem);
+  line-height:1.32;color:var(--primary);letter-spacing:.01em;
+  margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:var(--accent);border-bottom:4px solid var(--accent-soft)}
+.hero p.lead{color:var(--muted);font-size:clamp(.98rem,1.7vw,1.1rem);max-width:36em}
+.hero-tags{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:1.4rem}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--primary);
+  border-radius:999px;padding:.32rem .85rem;font-size:.84rem;font-weight:600;
+}
+.hero-figure{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);border:1px solid var(--line);
+}
+.hero-figure figcaption{
+  padding:.7rem 1rem;font-size:.82rem;color:var(--muted);
+  border-top:1px solid var(--line);
+}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:clamp(1.3rem,2.6vw,1.7rem);color:var(--primary)}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+
+/* 通用板块 */
+section{padding:clamp(2.4rem,6vw,4.4rem) 0}
+.section-head{max-width:52rem;margin-bottom:clamp(1.4rem,3.4vw,2.2rem)}
+.section-head h2{
+  font-size:clamp(1.32rem,2.9vw,1.85rem);color:var(--primary);
+  margin-bottom:.6rem;position:relative;padding-left:1rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.32em;bottom:.32em;
+  width:6px;border-radius:3px;background:linear-gradient(180deg,var(--primary),var(--accent));
+}
+.section-head p{color:var(--muted)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.2vw,1.6rem)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(1rem,2.2vw,1.6rem)}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#cfdbe8}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#e7edf5}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem;color:var(--primary);line-height:1.5}
+.card-body p{font-size:.92rem;color:var(--muted)}
+.card-meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:#7b8a9a;margin-top:auto;padding-top:.5rem}
+.pill{background:var(--accent-soft);color:#8c4a40;border-radius:999px;padding:.12rem .6rem;font-weight:600}
+
+/* 故事时间线 */
+.timeline{list-style:none;position:relative;padding-left:1.6rem}
+.timeline::before{
+  content:"";position:absolute;left:.4rem;top:.4rem;bottom:.4rem;
+  width:2px;background:linear-gradient(180deg,var(--primary),var(--accent-soft));
+}
+.timeline li{position:relative;padding:0 0 1.5rem 0}
+.timeline li::before{
+  content:"";position:absolute;left:-1.42rem;top:.55rem;
+  width:11px;height:11px;border-radius:50%;
+  background:#fff;border:3px solid var(--accent);
+}
+.timeline h3{font-size:1.02rem;color:var(--primary);margin-bottom:.3rem}
+.timeline p{font-size:.92rem;color:var(--muted)}
+.timeline time{font-size:.78rem;color:#8896a4;display:block;margin-top:.2rem}
+
+/* 筛选标签 */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  border-radius:999px;padding:.38rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:all .2s;font-weight:500;
+}
+.chip:hover{border-color:var(--primary-light);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.hidden{display:none !important}
+
+/* 人物 & 引言 */
+.quote-block{
+  background:linear-gradient(140deg,#fff,#f2f6fb);
+  border:1px solid var(--line);border-left:6px solid var(--accent);
+  border-radius:var(--radius);padding:clamp(1.2rem,3vw,1.9rem);
+  font-size:clamp(1rem,1.9vw,1.15rem);color:var(--primary);
+  box-shadow:var(--shadow);
+}
+.quote-block footer{margin-top:.8rem;font-size:.86rem;color:var(--muted);font-weight:500}
+.figure-row{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(.8rem,2vw,1.3rem);margin-top:1.6rem}
+.figure-row figure{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.figure-row figure img{aspect-ratio:1/1;object-fit:cover}
+.figure-row figcaption{padding:.7rem .9rem;font-size:.84rem;color:var(--muted)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  overflow:hidden;box-shadow:var(--shadow);
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:600;color:var(--primary);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--accent);transition:transform .2s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--muted)}
+.faq-item.open .faq-a{max-height:320px}
+
+/* 互动按钮区 */
+.actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  border:1px solid var(--line);background:#fff;color:var(--primary);
+  border-radius:999px;padding:.55rem 1.15rem;font-size:.9rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.4rem;
+  transition:all .2s;font-weight:600;
+}
+.btn:hover{border-color:var(--primary-light);box-shadow:var(--shadow)}
+.btn.primary{background:var(--primary);border-color:var(--primary);color:#fff}
+.btn.primary:hover{background:var(--accent);border-color:var(--accent)}
+.btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#8c4a40}
+.btn.saved{background:#e3f0e6;border-color:#7aa889;color:#2f6b45}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--primary);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 10px 30px rgba(31,58,95,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;
+  border-radius:50%;border:none;background:var(--primary);color:#fff;
+  font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:all .25s;z-index:60;box-shadow:var(--shadow-hover);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+
+/* 页脚 */
+.site-footer{
+  background:linear-gradient(160deg,#1f3a5f,#162c4a);
+  color:#c7d5e6;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem)}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.9}
+.site-footer ul{list-style:none}
+.site-footer a{color:#b7c8dc}
+.site-footer a:hover{color:#fff}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  font-size:.8rem;text-align:center;color:#93a7bf;
+}
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;width:100%;flex-direction:column;
+    border-top:1px solid var(--line);margin-top:.6rem;padding-top:.6rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-wrap{flex-wrap:wrap}
+  .grid-3,.grid-2,.figure-row{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .searchbar{max-width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="我和老女人 首页">我和老女人</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#stories">情感故事</a></li>
+        <li><a href="#wisdom">生活智慧</a></li>
+        <li><a href="#voices">人物说</a></li>
+        <li><a href="#notes">相处笔记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">我和老女人：<em>跨越年龄的相处</em>，一场关于理解与成长的长谈</h1>
+        <p class="lead">“我和老女人”不是一个猎奇的标签，而是一段段真实发生过的相遇。她可能比你年长二十岁，也可能是邻里间那位总在傍晚晾衣服的阿姨。这里记录我们与成熟女性之间的对话、误会、和解与陪伴，把那些说不出口的感受，慢慢讲清楚。</p>
+        <div class="hero-tags">
+          <span class="tag">中年女性</span>
+          <span class="tag">情感故事</span>
+          <span class="tag">成熟女人</span>
+          <span class="tag">生活智慧</span>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>收录故事</span></div>
+          <div><strong>36</strong><span>受访女性</span></div>
+          <div><strong>9</strong><span>城市走访</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=70" alt="一位中年女性坐在窗边安静地阅读，阳光落在书页上" loading="eager" width="900" height="600">
+        <figcaption>一个安静的下午，往往是一段深谈的开始。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 情感故事 -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="storiesTitle">我和老女人的情感故事</h2>
+        <p>这些故事没有戏剧化的冲突，更多是日常里被忽略的细节。你可以按主题筛选，看看哪一段与你相似。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="故事主题筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="family">家庭相处</button>
+        <button class="chip" data-filter="work">职场前辈</button>
+        <button class="chip" data-filter="neighbor">邻里之间</button>
+        <button class="chip" data-filter="friend">忘年之交</button>
+      </div>
+
+      <div class="searchbar" style="margin-bottom:1.6rem" role="search">
+        <label for="storySearch" class="sr-only">搜索故事</label>
+        <input type="search" id="storySearch" placeholder="输入关键词，如 厨房、退休、搬家…">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="grid-3" id="storyGrid">
+        <article class="card" data-cat="family">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="厨房里一位中年女性正在教年轻人揉面" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>她说，面要揉到不粘手，日子也一样</h3>
+            <p>搬回老家那年，我和隔壁的老女人一起学做馒头。她从不催我，只说急不得。后来我才明白，她教我的不是面，是怎么跟生活讲和。</p>
+            <div class="card-meta"><span class="pill">家庭相处</span><span>2026-10-18</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="work">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=700&q=70" alt="办公室里一位成熟女性向年轻同事讲解方案" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>第一份工作的师父，是个被误解的“老女人”</h3>
+            <p>她说话直、要求高，同事都躲着她。直到项目出事那晚，她一个人扛下责任，我才知道严厉背后藏着多少体面。</p>
+            <div class="card-meta"><span class="pill">职场前辈</span><span>2026-09-26</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="neighbor">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="楼道里一位中年女性递出一碗热汤给邻居" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>楼道里那碗汤，暖了我整个冬天</h3>
+            <p>独居第二年，我对门的老女人总在饭点敲我门。起初我嫌麻烦，后来才懂，那是她笨拙又体面的关心方式。</p>
+            <div class="card-meta"><span class="pill">邻里之间</span><span>2026-08-12</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="friend">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=700&q=70" alt="公园长椅上两位年龄不同的女性并排聊天" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>三十岁的差距，没挡住我们说心里话</h3>
+            <p>她五十岁，我二十岁。我们在公园长椅认识，聊婚姻、聊工作、聊不甘心。她笑说，你的难我也走过，只是那年没人听我说。</p>
+            <div class="card-meta"><span class="pill">忘年之交</span><span>2026-07-30</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="family">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=70" alt="母亲与女儿在家中沙发上相对而坐交谈" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>我和我妈，花了十年才学会好好说话</h3>
+            <p>她总说我叛逆，我总嫌她唠叨。直到她第一次说“我也怕老”，我们之间的墙才裂开一道缝。</p>
+            <div class="card-meta"><span class="pill">家庭相处</span><span>2026-06-15</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="work">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=700&q=70" alt="会议桌旁成熟女性与团队讨论工作" loading="lazy" width="700" height="440">
+          </div>
+          <div class="card-body">
+            <h3>她辞职那天，把客户名单留给了我</h3>
+            <p>公司里人人都叫她老女人，只有我知道，她走之前熬了三个通宵，把每个客户都标注得清清楚楚。</p>
+            <div class="card-meta"><span class="pill">职场前辈</span><span>2026-05-08</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="actions">
+        <button class="btn primary" id="likeBtn" data-count="326" aria-pressed="false">👍 喜欢 <span id="likeCount">326</span></button>
+        <button class="btn" id="saveBtn" aria-pressed="false">🔖 收藏</button>
+        <button class="btn" id="copyBtn">🔗 复制链接</button>
+        <button class="btn" id="shareBtn">📤 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 生活智慧 -->
+  <section id="wisdom" style="background:#eef3f9" aria-labelledby="wisdomTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="wisdomTitle">成熟女人教我的那些生活智慧</h2>
+        <p>和年长女性相处久了会发现，她们的答案往往不响，却稳。这里整理我从“老女人”身上学到的做事与做人的方式。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-body">
+            <h3>一、把情绪放一放，先把事情做完</h3>
+            <p>她从不否认委屈，只是说委屈解决不了眼前的活。等事情做完，情绪往往也退了一半。这种顺序感，是我和她相处后最大的收获。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>二、不追问，是一种体面</h3>
+            <p>她很少问我工资、对象和打算，只在我说的时候认真听。后来我学她把“你最近怎么样”换成“有空一起吃饭”，关系反而更近了。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>三、日子要有具体的盼头</h3>
+            <p>她每天固定时间浇花、散步、听一段戏。她说人不能只活在责任里，得有一件小事是自己等着去做的，这样才不会被日子推着走。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>四、允许别人和自己不一样</h3>
+            <p>她年轻时也爱争对错。现在她说，争赢了也没人给你发奖，不如把力气留给真正在意的人。这句话我记了很久。</p>
+          </div>
+        </article>
+      </div>
+
+      <ul class="timeline" style="margin-top:2.2rem">
+        <li>
+          <h3>初识：她只是个“老女人”</h3>
+          <p>最初我也用过这个词，带着距离和一点不耐烦。真正的转折，是某次她替我解围，却一句都没提。</p>
+          <time datetime="2026-03-04">2026 年 3 月</time>
+        </li>
+        <li>
+          <h3>靠近：从一顿饭开始</h3>
+          <p>她做饭，我洗碗。厨房很小，话却越说越多。我们开始聊各自年轻时后悔的事。</p>
+          <time datetime="2026-05-19">2026 年 5 月</time>
+        </li>
+        <li>
+          <h3>理解：她也会害怕</h3>
+          <p>她说最怕的不是变老，是变成没人愿意听她说话的人。那天我第一次主动握了她的手。</p>
+          <time datetime="2026-08-22">2026 年 8 月</time>
+        </li>
+        <li>
+          <h3>并肩：我们都在学</h3>
+          <p>她学用手机拍照，我学着不急着反驳。我们互相纠正，也互相成全。</p>
+          <time datetime="2026-11-10">2026 年 11 月</time>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 人物说 -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="voicesTitle">人物说：她们怎样看待“老”这件事</h2>
+        <p>我们走访了不同城市的成熟女性，请她们谈谈年龄、关系和自我。以下是她们愿意分享的部分。</p>
+      </div>
+
+      <div class="quote-block">
+        “我不怕别人叫我老女人，我怕的是他们叫完就不打算听我说话了。”
+        <footer>—— 林阿姨，54 岁，退休教师</footer>
+      </div>
+
+      <div class="figure-row">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=600&q=70" alt="一位中年女性在阳台修剪绿植，神情专注" loading="lazy" width="600" height="600">
+          <figcaption>“把花养好，比跟人争一句对错实在。”</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=600&q=70" alt="成熟女性在书桌前写信，桌上有一杯热茶" loading="lazy" width="600" height="600">
+          <figcaption>“我写下来，是为了不把话憋成病。”</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=600&q=70" alt="中年女性与年轻朋友一起散步，边走边聊" loading="lazy" width="600" height="600">
+          <figcaption>“跟年轻人待久了，人也会轻一点。”</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 相处笔记 -->
+  <section id="notes" style="background:#eef3f9" aria-labelledby="notesTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="notesTitle">我和老女人的相处笔记</h2>
+        <p>不是道理，是一些具体可做的小事。若你也正和一位年长女性相处，或许可以从中挑一条试试。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card"><div class="card-body">
+          <h3>先听完整，再回应</h3>
+          <p>她讲往事时常绕远路，别急着打断。等她说完了，往往会自己回到重点。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>记住她提过的小偏好</h3>
+          <p>她说过喜欢桂花味，下次带一包桂花茶。被记住的重量，比礼物本身大。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>别用“您年纪大了”开头</h3>
+          <p>这句话会瞬间拉开距离。换成“你觉得呢”，她会更愿意把经验交给你。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>请教一件她擅长的事</h3>
+          <p>腌菜、缝扣子、看人。让她有用武之地，比一味照顾更让她自在。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>允许沉默存在</h3>
+          <p>一起坐着不说话也不尴尬，是关系真正变好的标志。</p>
+        </div></article>
+        <article class="card"><div class="card-body">
+          <h3>把感谢说出口</h3>
+          <p>她做的饭、留的灯、忍下的话，都值得一句明确的谢谢。</p>
+        </div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="faqTitle">关于“我和老女人”的常见问答</h2>
+        <p>这些是读者最常问的问题，我们尽量用平实的话回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“老女人”这个称呼是不是不尊重？</button>
+          <div class="faq-a"><p>称呼本身没有绝对的对错，关键在于语境与语气。我们在站内保留这个词，是想还原最初真实的距离感，也提醒自己：看见一个人，永远比给她贴标签更重要。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么想记录和年长女性的相处？</button>
+          <div class="faq-a"><p>因为这类关系常被简化成“代沟”或“婆媳矛盾”。我们相信里面有更多细腻的部分值得被写下来，比如互相学习、彼此照看，以及时间带来的宽容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">故事是真的吗？可以投稿吗？</button>
+          <div class="faq-a"><p>站内故事基于真实相处经历整理撰写，细节有文学化处理。我们欢迎读者投稿，写下你和身边成熟女性的故事，让更多相似的处境被理解。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样和年长女性建立舒服的关系？</button>
+          <div class="faq-a"><p>从具体的小事开始：一起吃饭、请教她擅长的事、认真听完她的话。不必刻意亲近，也别急着评判，时间会帮你找到合适的距离。</p></div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <a class="btn primary" href="#stories">回到故事列表</a>
+        <button class="btn" id="topBtn2">回到顶部 ↑</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>我和老女人</h3>
+        <p>一个记录跨越年龄相处故事的角落。我们不急着下结论，只把那些真实的、温热的、有时也笨拙的瞬间，好好放在这里。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#stories">情感故事</a></li>
+          <li><a href="#wisdom">生活智慧</a></li>
+          <li><a href="#voices">人物说</a></li>
+          <li><a href="#notes">相处笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>中年女性</li>
+          <li>成熟女人</li>
+          <li>情感故事</li>
+          <li>生活智慧</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 我和老女人 · 记录理解与陪伴。内容仅供阅读交流。</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 故事筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#storyGrid .card'));
+  var searchInput = document.getElementById('storySearch');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = card.textContent.toLowerCase();
+      var qOk = !q || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    if(visible === 0){
+      showToast('没有找到匹配的故事，换个词试试');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 200);
+  });
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim()){
+      showToast('已为你筛选相关故事');
+    }
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '谢谢你的喜欢' : '已取消喜欢');
+  });
+
+  // 收藏
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '✅ 已收藏' : '🔖 收藏';
+    showToast(saved ? '已加入收藏' : '已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    } else {
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var text = '我和老女人：跨越年龄的相处，一场关于理解与成长的长谈';
+    if(navigator.share){
+      navigator.share({ title: document.title, text: text, url: window.location.href }).catch(function(){});
+    } else {
+      showToast('可复制链接，分享给愿意听你说话的人');
+      fallbackCopy(window.location.href);
+    }
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive:true });
+  function backToTop(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  }
+  toTop.addEventListener('click', backToTop);
+  document.getElementById('topBtn2').addEventListener('click', backToTop);
+})();
+</script>
+</body>
+</html>
